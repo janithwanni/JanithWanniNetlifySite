@@ -1,10 +1,10 @@
 ---
 title: "Software"
-description: "R packages for explainable AI, visualisation and data generation by Janith Wanniarachchi"
+description: "R packages and Quarto extensions for explainable AI, visualisation and data generation by Janith Wanniarachchi"
 ---
 
 ::: {.lede}
-I think software counts as research output. These are the R packages I've written or contributed to, most of them built to answer a question in my research.
+I think software counts as research output. These are the R packages and Quarto extensions I've written or contributed to, most of them built to answer a question in my research.
 More on [GitHub](https://github.com/janithwanni).
 :::
 
@@ -95,6 +95,44 @@ Detects data leakage between series in forecasting competitions. I sped up its c
 
 [CRAN](https://cran.r-project.org/package=tsdataleaks) ·
 [GitHub](https://github.com/thiyangt/tsdataleaks)
+:::
+
+:::
+
+## Quarto extensions
+
+::: {.cards}
+
+::: {.card}
+### quarto-mergeant
+
+Review comments for rendered Quarto pages. Select text to annotate it, reply and resolve threads, track each section's review status, and export the comments as a to-do list for the writer.
+
+[Quarto]{.badge} [Writing]{.badge}
+
+[GitHub](https://github.com/janithwanni/quarto-mergeant)
+:::
+
+::: {.card}
+### quarto-one-chart
+
+Flowcharts written as a few lines of text, drawn natively in every format: TikZ for LaTeX PDFs, Typst drawing for Typst PDFs and inline SVG for HTML. It's pure Lua, so there's nothing else to install, and it also reads Mermaid and DOT.
+
+[Quarto]{.badge} [Diagrams]{.badge}
+
+[Docs](https://janithwanni.github.io/quarto-one-chart/) ·
+[GitHub](https://github.com/janithwanni/quarto-one-chart)
+:::
+
+::: {.card}
+### quarto-zoomfig
+
+An interactive "zoom into a point" figure for HTML documents and revealjs slides. Clicking a pulsing hotspot zooms a close-up out of the main plot, and an R helper builds the figure from ggplots.
+
+[Quarto]{.badge} [Visualisation]{.badge}
+
+[Demo](https://janithwanni.github.io/quarto-zoomfig/) ·
+[GitHub](https://github.com/janithwanni/quarto-zoomfig)
 :::
 
 :::

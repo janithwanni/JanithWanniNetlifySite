@@ -333,7 +333,7 @@
     "route": "/software/",
     "fragment": "/c/software.html",
     "title": "Software · Janith Wanniarachchi",
-    "description": "R packages for explainable AI, visualisation and data generation by Janith Wanniarachchi"
+    "description": "R packages and Quarto extensions for explainable AI, visualisation and data generation by Janith Wanniarachchi"
   },
   {
     "route": "/talks/",
