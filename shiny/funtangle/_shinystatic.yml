@@ -1,0 +1,9 @@
+id: funtangle
+title: funtangle, function call graphs
+source:
+  type: function
+  call: funtangle::funtangle_app()
+  package: { local: ~/Documents/Packages/funtangle }
+port:
+  # Points funtangle at cran.r-universe.dev, which (unlike CRAN) sends CORS headers.
+  overlay: overlay

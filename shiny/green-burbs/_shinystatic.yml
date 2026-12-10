@@ -1,0 +1,24 @@
+id: green-burbs
+title: green-burbs, the 3-30-300 rule
+source: { type: local, path: ~/Documents/R_projects/green-burbs }
+files:
+  # Only what app.R uses; the pipeline, docs and caches stay out.
+  include:
+    - R/route_app.R
+    - R/config.R
+    - R/trees.R
+    - data/*/green_suburbs.rds
+    - data/*/parks_ll.rds
+    - data/*/entrances_ll.rds
+    - data/*/settings.rds
+    - data/*/walk_network.rds
+    - data/*/homes.rds
+  # Too big for app.json, so served next to the app and fetched per city.
+  serve: ["data/**"]
+  # The tree view reads the Melbourne canopy mosaic and treetop tiles (zoom 14),
+  # which live in the app's gitignored cache/.
+  mount:
+    - { from: cache/canopy/mosaic_melbourne.vrt, to: cache/canopy/ }
+    - { from: "cache/canopy/14_*.tif", to: cache/canopy/ }
+    - { from: "cache/treetops/14_*.rds", to: cache/treetops/ }
+    - { from: cache/melbourne/treetops.rds, to: cache/melbourne/ }

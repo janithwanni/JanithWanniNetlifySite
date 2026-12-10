@@ -1,0 +1,20 @@
+id: flood-route
+title: Flood-aware routing
+source: { type: local, path: ~/Documents/R_projects/flood-route }
+# ghroute is pure R over rJava: the local fork ships as a pure-R package and
+# its java/ jars go on the in-page JVM's class path.
+install: [local::~/Documents/R_projects/ghroute]
+runtimes:
+  rJava:
+    backend: cheerpj
+    options:
+      version: 8
+      # GraphHopper writes a lock file into the store, so Java gets a writable copy.
+      java_files:
+        data/gh-cache-melbourne: /files/gh-cache-melbourne
+files:
+  mount:
+    # The prebuilt Melbourne graph (gitignored in the app's repo).
+    - { from: data/gh-cache-melbourne/, to: data/gh-cache-melbourne/ }
+  # router() checks the OSM extract exists, but never reads it when the store is there.
+  placeholder: [data/Melbourne.osm.pbf]

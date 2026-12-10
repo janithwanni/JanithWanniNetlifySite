@@ -65,3 +65,6 @@ raw/
 .wrangler/
 
 /.luarc.json
+
+# shinystatic export (large; deployed separately)
+shiny/_site/
