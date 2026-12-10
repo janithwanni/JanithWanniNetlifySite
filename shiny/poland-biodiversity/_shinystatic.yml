@@ -1,0 +1,10 @@
+id: poland-biodiversity
+title: Biodiversity in Poland
+source: { type: local, path: ~/Documents/R_projects/appsilon-assessment-janith }
+files:
+  # The app reads the parquet files; the .rda copies, tests and docs aren't needed.
+  # DESCRIPTION lists arrow and dev-only packages; the app runs from app.R and R/.
+  exclude: ["data/*.rda", "tests/**", "man/**", "README.md", DESCRIPTION, NAMESPACE, "*.Rproj"]
+port:
+  # arrow can't load in webR, and the cluster plugin must be in the page from the start.
+  prebuild: port/prebuild.R

@@ -11,7 +11,7 @@
     "build": "vite build && node scripts/prerender.mjs",
     "preview": "vite preview",
     "pages:dev": "npm run build && wrangler pages dev dist --compatibility-date=2026-10-01",
-    "apps": "cd shiny && Rscript -e \"shinystatic::export(c('flood-route','green-burbs','funtangle'), dest = '_site', clean = TRUE)\" && cp -R front/. _site/",
+    "apps": "cd shiny && Rscript -e \"shinystatic::export(c('flood-route','green-burbs','funtangle','bird-watcher','poland-biodiversity'), dest = '_site', clean = TRUE)\" && cp -R front/. _site/",
     "apps:serve": "cd shiny && Rscript -e \"shinystatic::serve('_site')\"",
     "apps:deploy": "wrangler pages deploy shiny/_site --project-name janithwanni-apps --branch main"
   },

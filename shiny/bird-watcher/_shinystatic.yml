@@ -1,0 +1,8 @@
+id: bird-watcher
+title: Bird watcher
+source: { type: local, path: ~/Documents/R_projects/abuja-use-r-bird-watcher }
+files:
+  exclude: ["archive/**"]
+port:
+  # arrow can't load in webR: parquet -> rds and a lighter library() list, at build time.
+  prebuild: port/prebuild.R

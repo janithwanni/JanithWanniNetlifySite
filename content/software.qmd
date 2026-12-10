@@ -144,7 +144,8 @@ These Shiny apps run entirely in your browser (R on webR, exported with [shinyst
 - **[Flood-aware routing](https://apps.janithwanni.com/flood-route/)**: pick a start and an end in Melbourne, paint the areas that are flooded or inaccessible, and the route avoids every road that touches them. GraphHopper runs on a JVM inside the page.
 - **[green-burbs](https://apps.janithwanni.com/green-burbs/)**: checks homes in inner and middle Melbourne and Brisbane against the 3-30-300 greenery rule: 3 trees in view, 30% canopy cover and a park within a 300 m walk.
 - **[funtangle](https://apps.janithwanni.com/funtangle/)**: draws how the functions of any CRAN package call one another, with each function's documentation, size and source.
-- **[Bird watcher](https://janithwanni.shinyapps.io/abuja-bird-watcher/)**: a Shiny and leaflet app for exploring bird-watching sites in Nigeria with GBIF data, built for the Abuja useR group.
+- **[Bird watcher](https://apps.janithwanni.com/bird-watcher/)**: a Shiny and leaflet app for exploring bird-watching sites in Nigeria with GBIF data, built for the Abuja useR group.
+- **[Biodiversity in Poland](https://apps.janithwanni.com/poland-biodiversity/)**: a modular Shiny dashboard of GBIF species sightings in Poland from 1984 to 2020. Search by scientific or common name to see where a species was seen, how its monthly counts changed, and photos of it.
 - **[Clamp maker](https://clamp-maker.netlify.app/)**: a Svelte app that runs R in the browser with webR to generate and download synthetic two-class datasets. It led to sillysplines. ([GitHub](https://github.com/janithwanni/clamp-maker))
 - **Netball data entry**: a real-time Shiny app backed by Azure SQL for the Sri Lankan national netball team (Sports Analytics Unit, University of Sri Jayewardenepura).
 - **Shiny dashboards for life-sciences clients** at [Appsilon](https://www.appsilon.com), plus engineering support for their R packages.

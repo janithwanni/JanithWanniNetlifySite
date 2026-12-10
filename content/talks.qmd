@@ -120,7 +120,7 @@ Dr. Stephen Balogun was my coordinator for the useR! 2022 conference and after t
 <div class = "talk-links">
 
 [Slides](https://abuja-use-r-september-2022-leaflet.netlify.app/#/) 
-[Shiny application](https://janithwanni.shinyapps.io/abuja-bird-watcher/)
+[Shiny application](https://apps.janithwanni.com/bird-watcher/)
 
 </div>
 
