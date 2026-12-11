@@ -28,6 +28,18 @@
 <p><span class="badge">In development</span> <span class="badge">Teaching</span></p>
 <p><a href="https://janithwanni.github.io/sillysplines/">Docs</a> · <a href="https://github.com/janithwanni/sillysplines">GitHub</a></p>
 </section>
+<section id="shinystatic" class="card">
+<h3>shinystatic</h3>
+<p>Exports Shiny apps as static sites that run entirely in the browser, on shinylive and webR. It also ships packages with no WebAssembly build, serves large data files on demand, and runs apps that use rJava, reticulate or V8 unchanged. Before exporting, it reports what can’t run in a browser, and why.</p>
+<p><span class="badge">In development</span> <span class="badge">Shiny</span></p>
+<p><a href="https://janithwanni.github.io/shinystatic/">Docs</a> · <a href="https://github.com/janithwanni/shinystatic">GitHub</a></p>
+</section>
+<section id="gputracer" class="card">
+<h3>gputracer</h3>
+<p>Interactive 3D terrain and maps rendered on the GPU with WebGPU. It takes matrices, terra and raster grids, extruded sf polygons and ggplots, casts sun shadows, and lets you orbit the scene and move the sun through the day. The output is an htmlwidget for Quarto, R Markdown and Shiny.</p>
+<p><span class="badge">In development</span> <span class="badge">Visualisation</span></p>
+<p><a href="https://github.com/janithwanni/gputracer">GitHub</a></p>
+</section>
 </div>
 <h2 id="contributor">Contributor</h2>
 <div class="cards">
@@ -72,13 +84,14 @@
 </section>
 </div>
 <h2 id="apps-tools">Apps &amp; tools</h2>
-<p>These Shiny apps run entirely in your browser (R on webR, exported with <a href="https://janithwanni.github.io/shinystatic/">shinystatic</a>), so the first load takes a little while.</p>
+<p>These web apps run entirely in your browser (R on webR, exported with <a href="https://janithwanni.github.io/shinystatic/">shinystatic</a>), so the first load takes a little while.</p>
 <ul>
 <li><strong><a href="https://apps.janithwanni.com/flood-route/">Flood-aware routing</a></strong>: pick a start and an end in Melbourne, paint the areas that are flooded or inaccessible, and the route avoids every road that touches them. GraphHopper runs on a JVM inside the page.</li>
 <li><strong><a href="https://apps.janithwanni.com/green-burbs/">green-burbs</a></strong>: checks homes in inner and middle Melbourne and Brisbane against the 3-30-300 greenery rule: 3 trees in view, 30% canopy cover and a park within a 300 m walk.</li>
 <li><strong><a href="https://apps.janithwanni.com/funtangle/">funtangle</a></strong>: draws how the functions of any CRAN package call one another, with each function’s documentation, size and source.</li>
 <li><strong><a href="https://apps.janithwanni.com/bird-watcher/">Bird watcher</a></strong>: a Shiny and leaflet app for exploring bird-watching sites in Nigeria with GBIF data, built for the Abuja useR group.</li>
 <li><strong><a href="https://apps.janithwanni.com/poland-biodiversity/">Biodiversity in Poland</a></strong>: a modular Shiny dashboard of GBIF species sightings in Poland from 1984 to 2020. Search by scientific or common name to see where a species was seen, how its monthly counts changed, and photos of it.</li>
+<li><strong><a href="https://election-map-test.janithcwanni.workers.dev/">Victorian election map</a></strong>: an interactive map of Victoria’s 88 Legislative Assembly districts with the 2022 results, the live 2026 count and a mode that compares the two. Click a district for the suburbs inside it, every count of its distribution of preferences, and results for each suburb and booth. Built with SvelteKit and D3. (<a href="https://github.com/janithwanni/election-map-test">GitHub</a>)</li>
 <li><strong><a href="https://clamp-maker.netlify.app/">Clamp maker</a></strong>: a Svelte app that runs R in the browser with webR to generate and download synthetic two-class datasets. It led to sillysplines. (<a href="https://github.com/janithwanni/clamp-maker">GitHub</a>)</li>
 <li><strong>Netball data entry</strong>: a real-time Shiny app backed by Azure SQL for the Sri Lankan national netball team (Sports Analytics Unit, University of Sri Jayewardenepura).</li>
 <li><strong>Shiny dashboards for life-sciences clients</strong> at <a href="https://www.appsilon.com">Appsilon</a>, plus engineering support for their R packages.</li>

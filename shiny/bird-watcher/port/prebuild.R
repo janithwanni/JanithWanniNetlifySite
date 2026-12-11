@@ -5,7 +5,7 @@
 # read two parquet files. So the parquet files become .rds here, and the staged
 # app.R reads those instead. It also loads only the tidyverse packages it uses
 # (the tidyverse meta-package pulls in ~50 more, some of which can't work in a
-# browser) and drops reactlog, a development tool. One more fix is below.
+# browser) and drops reactlog, a development tool.
 stage <- Sys.getenv("STAGE_DIR")
 stopifnot(nzchar(stage), dir.exists(stage))
 
@@ -37,9 +37,4 @@ app <- edit(app, 'arrow::read_parquet("data/sci_names.parquet")', function(x) su
 app <- edit(app, "library(tidyverse)", function(x) "library(dplyr); library(tidyr); library(stringr)")
 app <- edit(app, "library(reactlog)", function(x) "")
 app <- edit(app, "reactlog_enable()", function(x) "")
-# The markers come from leafletProxy(), which adds the cluster plugin at run time;
-# under shinylive its scripts are requested before that path is served (404), so
-# the plugin is put in the page from the start instead.
-app <- edit(app, 'leafletOutput("map", width = "100%", height = "100%"),',
-  function(x) paste0(x, "\n    leaflet:::markerClusterDependencies(),"))
 writeLines(app, app_file)

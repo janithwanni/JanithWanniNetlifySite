@@ -1,13 +1,10 @@
 # Runs natively at build time (shinystatic `port: prebuild:`), on the staged copy
 # of the app in STAGE_DIR; the app's own repo is untouched.
 #
-# 1. arrow has no WebAssembly build that loads in webR, and the app only uses it
-#    to read two parquet files. They become .rds here, read as plain R vectors
-#    (arrow's default ALTREP columns would still need arrow to load), and the
-#    staged app.R reads those instead.
-# 2. The map's markers come from leafletProxy(), which adds the marker-cluster
-#    plugin at run time; under shinylive its scripts are requested before that
-#    path is served (404), so the plugin is put in the page from the start.
+# arrow has no WebAssembly build that loads in webR, and the app only uses it
+# to read two parquet files. They become .rds here, read as plain R vectors
+# (arrow's default ALTREP columns would still need arrow to load), and the
+# staged app.R reads those instead.
 #
 # Each edit stops the build if its target text is gone, so upstream changes
 # can't slip past silently.
@@ -39,5 +36,3 @@ for (f in files) {
   from <- sprintf('arrow::read_parquet("data/%s.parquet")', f)
   edit_file(app, from, function(x) sub(from, sprintf('readRDS("data/%s.rds")', f), x, fixed = TRUE))
 }
-edit_file(file.path(stage, "R", "module_map.R"), 'leaflet::leafletOutput(ns("map"),height="450px")',
-  function(x) paste0(x, ",\n    leaflet:::markerClusterDependencies()"))

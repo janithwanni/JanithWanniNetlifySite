@@ -58,6 +58,27 @@ An htmlwidget (Svelte front end) for drawing a linear-spline decision boundary a
 [GitHub](https://github.com/janithwanni/sillysplines)
 :::
 
+::: {.card}
+### shinystatic
+
+Exports Shiny apps as static sites that run entirely in the browser, on shinylive and webR. It also ships packages with no WebAssembly build, serves large data files on demand, and runs apps that use rJava, reticulate or V8 unchanged. Before exporting, it reports what can't run in a browser, and why.
+
+[In development]{.badge} [Shiny]{.badge}
+
+[Docs](https://janithwanni.github.io/shinystatic/) ·
+[GitHub](https://github.com/janithwanni/shinystatic)
+:::
+
+::: {.card}
+### gputracer
+
+Interactive 3D terrain and maps rendered on the GPU with WebGPU. It takes matrices, terra and raster grids, extruded sf polygons and ggplots, casts sun shadows, and lets you orbit the scene and move the sun through the day. The output is an htmlwidget for Quarto, R Markdown and Shiny.
+
+[In development]{.badge} [Visualisation]{.badge}
+
+[GitHub](https://github.com/janithwanni/gputracer)
+:::
+
 :::
 
 ## Contributor
@@ -139,13 +160,14 @@ An interactive "zoom into a point" figure for HTML documents and revealjs slides
 
 ## Apps & tools
 
-These Shiny apps run entirely in your browser (R on webR, exported with [shinystatic](https://janithwanni.github.io/shinystatic/)), so the first load takes a little while.
+These web apps run entirely in your browser (R on webR, exported with [shinystatic](https://janithwanni.github.io/shinystatic/)), so the first load takes a little while.
 
 - **[Flood-aware routing](https://apps.janithwanni.com/flood-route/)**: pick a start and an end in Melbourne, paint the areas that are flooded or inaccessible, and the route avoids every road that touches them. GraphHopper runs on a JVM inside the page.
 - **[green-burbs](https://apps.janithwanni.com/green-burbs/)**: checks homes in inner and middle Melbourne and Brisbane against the 3-30-300 greenery rule: 3 trees in view, 30% canopy cover and a park within a 300 m walk.
 - **[funtangle](https://apps.janithwanni.com/funtangle/)**: draws how the functions of any CRAN package call one another, with each function's documentation, size and source.
 - **[Bird watcher](https://apps.janithwanni.com/bird-watcher/)**: a Shiny and leaflet app for exploring bird-watching sites in Nigeria with GBIF data, built for the Abuja useR group.
 - **[Biodiversity in Poland](https://apps.janithwanni.com/poland-biodiversity/)**: a modular Shiny dashboard of GBIF species sightings in Poland from 1984 to 2020. Search by scientific or common name to see where a species was seen, how its monthly counts changed, and photos of it.
+- **[Victorian election map](https://election-map-test.janithcwanni.workers.dev/)**: an interactive map of Victoria's 88 Legislative Assembly districts with the 2022 results, the live 2026 count and a mode that compares the two. Click a district for the suburbs inside it, every count of its distribution of preferences, and results for each suburb and booth. Built with SvelteKit and D3. ([GitHub](https://github.com/janithwanni/election-map-test))
 - **[Clamp maker](https://clamp-maker.netlify.app/)**: a Svelte app that runs R in the browser with webR to generate and download synthetic two-class datasets. It led to sillysplines. ([GitHub](https://github.com/janithwanni/clamp-maker))
 - **Netball data entry**: a real-time Shiny app backed by Azure SQL for the Sri Lankan national netball team (Sports Analytics Unit, University of Sri Jayewardenepura).
 - **Shiny dashboards for life-sciences clients** at [Appsilon](https://www.appsilon.com), plus engineering support for their R packages.

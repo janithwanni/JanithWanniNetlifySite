@@ -6,5 +6,5 @@ files:
   # DESCRIPTION lists arrow and dev-only packages; the app runs from app.R and R/.
   exclude: ["data/*.rda", "tests/**", "man/**", "README.md", DESCRIPTION, NAMESPACE, "*.Rproj"]
 port:
-  # arrow can't load in webR, and the cluster plugin must be in the page from the start.
+  # arrow can't load in webR: parquet -> rds at build time.
   prebuild: port/prebuild.R
